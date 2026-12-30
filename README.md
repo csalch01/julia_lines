@@ -8,7 +8,7 @@ I did the above through WSL, but you could use a variety of different environmen
 
 Also ensure that your Julia environment includes the ```DelimitedFiles```, ```HDF5```, and ```Printf``` packages.
 
-# Input\
+# Input
 **Config**\
 ```julia_lines``` requires you to supply the initial atmospheric structure in the form of a ```.dat``` file. You can use the ```structure.m``` MATLAB script for this purpose:
 1. Import an atmospheric chemistry file with pressure (bar), temperature (K), total number density ($cm^{-3}), and species-specific volume mixing ratios (VMR) to MATLAB in alignment with the attached ```chemistry.dat``` example with the workspace name "```chemistry```" as a table. This script automatically uses the output file from the chemical equilibrium code ```Fastchem``` (https://github.com/newstrangeworlds/fastchem), but you can use or create whatever file you like, so long as it follows the same scheme, or you re-program the ```hapi_atm``` lines to correspond with your columns. Ensure that your column headers for species VMR are in Hill Notation (ex. H2O1 rather than H2O).
