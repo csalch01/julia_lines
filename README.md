@@ -1,3 +1,4 @@
+<img width="708" height="456" alt="absorption" src="https://github.com/user-attachments/assets/e0d13053-df84-4bff-be8a-5f1a678d8103" />
 # julia_lines
 I wrote this subroutine as part of my undergraduate thesis for 1D atmospheric radiative transfer calculations. It makes use of the HITRAN API (HAPI) through the Atmosphericabsorption.jl package to compute total line-by-line spectral opacity (standard, collision-induced absorption, water vapor continuum, aggregate) at layer midpoints over a desired wavenumber range.
 
