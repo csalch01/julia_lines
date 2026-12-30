@@ -1,7 +1,7 @@
 # julia_lines
 I wrote this subroutine as part of my undergraduate thesis for 1D atmospheric radiative transfer calculations. It makes use of the HITRAN API (HAPI) through the Atmosphericabsorption.jl package to compute total line-by-line spectral opacity (standard, collision-induced absorption, water vapor continuum, aggregate) at layer midpoints over a desired wavenumber range.
 
-#Prerequisites
+# Prerequisites
 Install Julia and Atmosphericabsorption.jl in alignment with:
 https://remotesensingtools.github.io/AtmosphericAbsorption.jl/dev/getting_started
 I did the above through WSL, but you could use a variety of different environments.
